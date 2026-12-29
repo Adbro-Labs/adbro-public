@@ -34,7 +34,6 @@ jobs:
       - name: Sync site to S3
         run: |
           aws s3 sync . "s3://${S3_BUCKET}/${S3_PREFIX}" \
-            --delete \
             --exclude ".git/*" \
             --exclude ".github/*" \
             --exclude "README.md"
